@@ -22,6 +22,7 @@ Use CSS to create an attractive webpage and properly align the Canvas.
 Validate the HTML and CSS code and execute the web application in Localhost.
 
 ## PROGRAM
+
 ```
 <html>
 <head>
@@ -65,11 +66,12 @@ ctx.fillText("NEATHRA R S(26018653)", 100, 350);
 
 </body>
 </html>
+
 ```
 
 
 ## OUTPUT
-
+![alt text](image.png)
 
 
 ## RESULT
